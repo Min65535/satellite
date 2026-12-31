@@ -1,0 +1,19 @@
+server:
+  udp_address: ":8308"
+
+gateway:
+  worker_count: 128
+  read_buffer_size: 4194304
+  write_buffer_size: 4194304
+  session_timeout: 180s
+  reassembly_timeout: 120s
+  cleanup_interval: 30s
+  ack_timeout: 8s
+  max_ack_timeout: 30s
+  send_window_size: 4
+  max_retries: 4
+  max_message_size: 5242880
+
+storage:
+  image_directory: "./storage/images"
+  max_image_size: 5242880
